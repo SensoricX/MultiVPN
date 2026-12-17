@@ -1,0 +1,5 @@
+/logs/
+/config.json
+/config.json.pending
+/openconnect/
+/.openconnect-*/
